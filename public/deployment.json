@@ -1,0 +1,8 @@
+
+{
+  "chainId": 11155111,
+  "token": "0x322C5a27dd045C17eFaF09289c12000c9d821DD5",
+  "factory": "0x5777142B21c9310e76E6BaF28B9095fcCfc171C8",
+  "registry": "0xf9F4A601550c9e7385785CB9772a10B5CDF39414",
+  "explorer": "https://sepolia.etherscan.io"
+}
